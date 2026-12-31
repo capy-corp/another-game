@@ -34,7 +34,7 @@ a{color:inherit}
   <h1>Locked</h1>
   <p>This site is closed for now. Enter the code to get in.</p>
   <form id="door"><label for="code">Code</label>
-    <input id="code" type="text" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" maxlength="24" required>
+    <input id="code" type="text" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" maxlength="40" required>
     <button id="go">Unlock</button></form>
   <p id="said" role="status"></p>
 </div></main>
@@ -87,11 +87,15 @@ $("door").onsubmit = async e => {
   e.preventDefault(); const go = $("go"); if (go.disabled) return; go.disabled = true; say("Checking...");
   let raw = null;
   try {
-    const typed = $("code").value.replace(/[\s-]/g, "").toUpperCase();
+    const typed = $("code").value.normalize("NFKC").toUpperCase().replace(/[^A-Z0-9]/g, "");
     const from = await crypto.subtle.importKey("raw", text.encode(typed), "PBKDF2", false, ["deriveBits"]);
     const bits = await crypto.subtle.deriveBits({ name: "PBKDF2", hash: "SHA-256", salt: bytes(LOCK.salt), iterations: LOCK.times }, from, 256);
     raw = await open(await use(bits), bytes(LOCK.key));
-  } catch (x) { say("Wrong code. Try again.", true); $("code").select(); }
+  } catch (x) {
+    if (!window.crypto || !crypto.subtle) say("This browser can't open the lock. Try Chrome, Edge or the Quest browser.", true);
+    else if (x.name === "OperationError") { say("Wrong code. Check every letter and try again.", true); $("code").select(); }
+    else say("Something went wrong in this browser (" + x.name + "). Try another browser.", true);
+  }
   if (raw) try { await enter(raw); try { sessionStorage.setItem(KEPT, btoa(String.fromCharCode(...new Uint8Array(raw)))); } catch (x) { } } catch (x) { say("The code is right, but the page didn't load. Try again.", true); }
   go.disabled = false;
 };
