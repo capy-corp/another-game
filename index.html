@@ -2,111 +2,104 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Another Game</title>
-<meta name="claude:search" content="Download page for Another Game, a VR war sandbox for Meta Quest headsets in private beta. People get the APK, see which maps are in it, and read how to install it. Black and white terminal look with corner brackets over a snowy screenshot of two military vehicles. Also called a game website or landing page.">
+<title>Locked</title>
+<meta name="robots" content="noindex,nofollow">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@400;600;700&display=swap">
 <style>
 :root{--ink:#f1f3f4;--dim:#b4babe;--line:#8d9498;--panel:rgba(8,9,10,.9);--red:#ff5a4f}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:76px;scroll-behavior:smooth}
 body{margin:0;color-scheme:dark;background:#0b0c0d;color:var(--ink);font:17px/1.5 Inconsolata,Consolas,"Courier New",monospace;overflow-x:clip}
-/* the picture stays put while the page moves over it */
-.sky{position:fixed;inset:0;z-index:-1;background:url(background.jpg) 42% 50%/cover no-repeat}
-.sky::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(0,0,0,.16) 0 1px,transparent 1px 3px),linear-gradient(180deg,rgba(6,7,8,.45),transparent 30%,transparent 50%,rgba(6,7,8,.72))}
-a{color:inherit}
-:focus-visible{outline:2px solid #fff;outline-offset:3px}
-.in{width:min(1120px,100% - 32px);margin-inline:auto}
-nav{position:sticky;top:0;z-index:2;background:var(--panel);border-bottom:1px solid var(--line)}
-nav .in{display:flex;align-items:center;gap:8px;padding-block:8px}
-nav b{margin-right:auto;font-size:18px;white-space:nowrap}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:6px 18px;border:1px solid var(--line);background:rgba(20,22,23,.9);color:var(--ink);text-decoration:none;text-transform:uppercase;text-align:center}
-.btn:hover,.btn.on{background:#eceeef;color:#0b0c0d;border-color:#eceeef}
-.btn.on:hover{background:#fff}
-header{min-height:calc(100svh - 61px);display:flex;align-items:flex-end;padding-block:48vh 32px}
 /* the menu's frame: thin line, bright corners */
 .box{position:relative;background:var(--panel);border:1px solid var(--line);padding:clamp(18px,3vw,34px)}
 .box::before{content:"";position:absolute;inset:-2px;pointer-events:none;--c:#fff 0 0;background:
 linear-gradient(var(--c)) 0 0/22px 4px,linear-gradient(var(--c)) 0 0/4px 22px,linear-gradient(var(--c)) 100% 0/22px 4px,linear-gradient(var(--c)) 100% 0/4px 22px,
 linear-gradient(var(--c)) 0 100%/22px 4px,linear-gradient(var(--c)) 0 100%/4px 22px,linear-gradient(var(--c)) 100% 100%/22px 4px,linear-gradient(var(--c)) 100% 100%/4px 22px;background-repeat:no-repeat}
-.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,320px);gap:20px 40px;align-items:end;width:100%}
-h1{margin:0;font-size:clamp(38px,6.4vw,68px);line-height:1;font-weight:700;text-transform:uppercase}
-h2{margin:0 0 18px;padding-bottom:12px;border-bottom:1px dashed var(--line);font-size:26px;line-height:1.1;text-transform:uppercase}
-h3{margin:0;font-size:22px;text-transform:uppercase}
-p{margin:0;max-width:66ch}
-.hero p{margin-top:12px;font-size:19px}
-.get .btn{width:100%;min-height:60px;font-size:23px;font-weight:700}
-.get small{display:block;margin-top:10px;color:var(--dim);font-size:15px;text-align:center}
-section{margin-bottom:32px}
-.maps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-.maps article{border:1px solid var(--line);display:flex;flex-direction:column}
-.maps img{display:block;width:100%;aspect-ratio:2;object-fit:cover}
-.maps div{padding:14px;display:grid;gap:6px;flex:1;align-content:start}
-.tag{border-top:1px solid var(--line);padding:9px;text-align:center;text-transform:uppercase}
-.tag.now{background:#eceeef;color:#0b0c0d}
-ol{list-style:none;margin:0;padding:0;counter-reset:n}
-ol li{counter-increment:n;display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;padding-block:14px;border-bottom:1px dashed #4b5154}
-ol li:last-child{border:0;padding-bottom:0}
-ol li::before{content:counter(n);height:44px;display:grid;place-items:center;border:1px solid var(--line);font-size:22px}
-ol b,.do b{text-transform:uppercase}
-.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 18px}
-.two section{display:flex;flex-direction:column}
-.do{display:grid;gap:14px}
-.alt{margin-top:22px;padding:16px;border:1px solid var(--line);display:grid;gap:6px}
-.warn{border-color:var(--red)}.warn h2{color:var(--red)}
-code{font:inherit;color:var(--dim);overflow-wrap:anywhere}
-footer{background:var(--panel);border-top:1px solid var(--line);padding-block:24px;font-size:15px;color:var(--dim)}
-footer .in{display:grid;gap:10px}footer p{max-width:none}
-@media(max-width:760px){.hero,.maps,.two{grid-template-columns:minmax(0,1fr)}.two{gap:0}.sky{background-position:24% 50%}header{padding-block:36vh 24px}}
-@media(max-width:560px){nav .opt{display:none}nav .btn{padding-inline:12px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+a{color:inherit}
+:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.shut{min-height:100svh;display:grid;place-items:center;padding:16px;background:repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 1px,transparent 1px 3px)}
+.shut .box{width:min(460px,100%);display:grid;gap:18px}
+.shut h1{margin:0;font-size:46px;line-height:1;text-transform:uppercase}
+.shut p{margin:0}
+.shut form{display:grid;gap:12px}
+.shut label{text-transform:uppercase}
+.shut input{width:100%;min-height:60px;padding:6px 14px;border:1px solid var(--line);border-radius:0;background:#000;color:var(--ink);font:700 26px/1 Inconsolata,Consolas,monospace;letter-spacing:.12em;text-align:center;text-transform:uppercase}
+.shut button{min-height:60px;border:1px solid #eceeef;background:#eceeef;color:#0b0c0d;font:700 23px/1 Inconsolata,Consolas,monospace;text-transform:uppercase;cursor:pointer}
+.shut button:hover{background:#fff}.shut button:disabled{background:transparent;color:var(--dim);border-color:var(--line);cursor:default}
+#said{min-height:1.5em;color:var(--dim)}#said.bad{color:var(--red)}
 </style>
 </head>
 <body>
-<div class="sky"></div>
-<nav aria-label="Main"><div class="in"><b>CAPY.CORP</b><a class="btn opt" href="#maps">Maps</a><a class="btn" href="#install">How to</a><a class="btn opt" href="#credits">Credits</a></div></nav>
+<main class="shut"><div class="box">
+  <h1>Locked</h1>
+  <p>This site is closed for now. Enter the code to get in.</p>
+  <form id="door"><label for="code">Code</label>
+    <input id="code" type="text" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" maxlength="24" required>
+    <button id="go">Unlock</button></form>
+  <p id="said" role="status"></p>
+</div></main>
+<script>
+"use strict";
+(() => {
+const LOCK = { salt: "PsrMprS4D2MeEToX70SLoA==", times: 1000000, key: "KdPSL7m/rQ66Gxayb+nbTquMPFNC4IEDBv0iRFUkf59KHlAnzLKoqebN5Jmn7FMgqvofGjli6fuEHlLb" }, KEPT = "open-df50fefd";
+const $ = id => document.getElementById(id), text = new TextEncoder();
+const bytes = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+const wait = ms => new Promise(r => setTimeout(r, ms));
+const open = (key, b, extra) => { b = new Uint8Array(b); const how = { name: "AES-GCM", iv: b.subarray(0, 12) }; if (extra) how.additionalData = text.encode(extra); return crypto.subtle.decrypt(how, key, b.subarray(12)); };
+const use = raw => crypto.subtle.importKey("raw", raw, "AES-GCM", false, ["decrypt"]);
+const say = (s, bad) => { $("said").textContent = s; $("said").className = bad ? "bad" : ""; };
 
-<header><div class="in"><div class="box hero">
-  <div><h1>Another Game</h1><p>A VR war sandbox. Drive the trucks, fly the helicopters, reload every gun by hand.</p></div>
-  <!-- NEW APK? Change the link, the size and the date here, and the checksum further down. -->
-  <div class="get"><a class="btn on" href="https://github.com/capy-corp/another-game/releases/latest/download/AnotherGame.apk">Install</a><small>705 MB, version 0.1, December 29, 2026</small></div>
-</div></div></header>
+async function get(url) {
+  for (let i = 0; ; i++) {
+    try { const r = await fetch(url); if (!r.ok) throw new Error(r.status); return await r.arrayBuffer(); }
+    catch (e) { if (i === 4) throw e; await wait(1500 * (i + 1)); }
+  }
+}
 
-<main class="in">
-<section id="maps" class="box"><h2>Maps</h2><div class="maps">
-  <article><img src="map1.jpg" alt="Desert road with military vehicles"><div><h3>Desert</h3><p>A wide open war zone with bases, tanks and helicopters.</p></div><span class="tag now">In this download</span></article>
-  <article><img src="map0.jpg" alt="Dark room inside the facility"><div><h3>Facility</h3><p>Dark rooms and halls. Mess around with guns, dummies and a forklift.</p></div><span class="tag now">In this download</span></article>
-  <article><img src="map2.jpg" alt="Foggy forest"><div><h3>Forest</h3><p>Foggy woods with rain, snow and blizzards.</p></div><span class="tag now">In this download</span></article>
-</div></section>
+// The code opens the key, the key opens the page
+async function enter(raw) {
+  const key = await use(raw), site = JSON.parse(new TextDecoder().decode(await open(key, await get("site.bin?df50fefd"), "site")));
+  const page = new DOMParser().parseFromString(site.page, "text/html");
+  document.title = page.title;
+  for (const s of document.head.querySelectorAll("style")) s.remove();
+  document.head.append(...page.head.querySelectorAll("style"));
+  document.body.replaceChildren(...page.body.childNodes); scrollTo(0, 0);
+  $("get").onclick = () => download(key, site);
+}
 
-<section id="install" class="box"><h2>How to install</h2><ol>
-  <li><p><b>Press Install</b> at the top of this page, in your headset's browser. The download starts right away.</p></li>
-  <li><p><b>Go to your files</b> and click on AnotherGame.apk. A popup shows you a few options. Click Install or Open.</p></li>
-  <li><p><b>Play.</b> The rest is straightforward. If you close the game and want to play again, go to Unknown Sources in your Oculus menu. The game should be there.</p></li>
-</ol>
-<div class="alt"><h3>Headset won't let you?</h3><p>Try ZArchiver, another file explorer. Open it, go to Downloads, find the game's APK, click on it and click Install.</p></div></section>
+async function download(key, site) {
+  const b = $("get"), how = $("how"), was = how.textContent, parts = []; b.disabled = true;
+  try {
+    for (let i = 0; i < site.pieces; i++) {
+      b.textContent = Math.floor(i * 100 / site.pieces) + "%"; how.textContent = "Downloading. Keep this page open.";
+      const name = "game-" + site.build + "-" + String(i).padStart(2, "0") + ".bin";
+      parts.push(new Blob([await open(key, await get(name), site.build + "/" + i + "/" + site.pieces)]));
+    }
+    const file = new Blob(parts, { type: "application/vnd.android.package-archive" });
+    if (file.size !== site.size) throw new Error("size");
+    const a = document.createElement("a"); a.href = URL.createObjectURL(file); a.download = "AnotherGame.apk";
+    const save = () => { document.body.append(a); a.click(); a.remove(); };
+    b.textContent = "Save again"; b.disabled = false; b.onclick = save; how.textContent = "Done. AnotherGame.apk is in your downloads."; save();
+  } catch (e) { b.textContent = "Try again"; b.disabled = false; how.textContent = "The download stopped. Check your internet, then try again."; }
+}
 
-<div class="two">
-<section class="box"><h2>Before you play</h2><div class="do">
-  <p><b>Headset:</b> Quest 2, Quest Pro, Quest 3 or Quest 3S. The first Quest is too old.</p>
-  <p><b>Online:</b> up to 16 players in a server, with voice chat. Everyone needs the same version.</p>
-  <p><b>Check your file (MD5):</b> <code>e9efc6eb5d470556583eb84f7c23a544</code></p>
-</div></section>
-<section class="box warn"><h2>17 and up</h2><div class="do">
-  <p>This game has blood, gore and gun violence. Don't play it if you're under 17.</p>
-  <p>It's a private beta, so expect bugs. Please don't pass the link around.</p>
-</div></section>
-</div>
+$("door").onsubmit = async e => {
+  e.preventDefault(); const go = $("go"); if (go.disabled) return; go.disabled = true; say("Checking...");
+  let raw = null;
+  try {
+    const typed = $("code").value.replace(/[\s-]/g, "").toUpperCase();
+    const from = await crypto.subtle.importKey("raw", text.encode(typed), "PBKDF2", false, ["deriveBits"]);
+    const bits = await crypto.subtle.deriveBits({ name: "PBKDF2", hash: "SHA-256", salt: bytes(LOCK.salt), iterations: LOCK.times }, from, 256);
+    raw = await open(await use(bits), bytes(LOCK.key));
+  } catch (x) { say("Wrong code. Try again.", true); $("code").select(); }
+  if (raw) try { await enter(raw); try { sessionStorage.setItem(KEPT, btoa(String.fromCharCode(...new Uint8Array(raw)))); } catch (x) { } } catch (x) { say("The code is right, but the page didn't load. Try again.", true); }
+  go.disabled = false;
+};
 
-<section id="credits" class="box"><h2>Credits</h2><div class="do">
-  <p><b>Vehicles:</b> @corbssss</p>
-  <p><b>Guns:</b> <a href="https://sketchfab.com/DU1701">D_U</a></p>
-  <p><b>More vehicles:</b> <a href="https://sketchfab.com/42manako">42manako</a></p>
-  <p><b>Black Mesa vehicles, props and textures:</b> Crowbar Collective and Valve</p>
-  <p><b>Licenses:</b> D_U's guns are <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. 42manako's vehicles are CC BY 4.0 or <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>. Some were changed for this game.</p>
-</div></section>
-</main>
-
-<footer><div class="in"><p>Another Game by Capy.Corp. A free fan project, not made or approved by Valve, Crowbar Collective or Meta.</p></div></footer>
+// Still open after a refresh, until the tab is closed
+let kept = null; try { kept = sessionStorage.getItem(KEPT); } catch (x) { }
+if (kept) enter(bytes(kept)).catch(() => { });
+})();
+</script>
 </body>
 </html>
